@@ -1,0 +1,8 @@
+__pycache__/
+build/
+install/
+log/
+*.pyc
+*.swp
+.DS_Store
+.vscode/
